@@ -1,0 +1,13 @@
+<%= turbo_frame_tag comment do %>
+  <div class="comment-card">
+    <div class="comment-body">
+      <%= simple_format(comment.body) %>
+    </div>
+    <div class="comment-meta">
+      <span class="comment-date"><%= time_ago_in_words(comment.created_at) %> ago</span>
+      <%= button_to "Delete", comment_path(comment.post, comment),
+            method: :delete,
+            class: "btn-delete-comment" %>
+    </div>
+  </div>
+<% end %>

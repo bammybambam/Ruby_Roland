@@ -70,11 +70,11 @@ If you get a result back with no errors, PostgreSQL is ready to go.
 
 Before the workshop, make sure you can check off every item:
 
-- [ ] Ruby installed (version 3.2+)
-- [ ] Rails installed (version 7.1+)
-- [ ] PostgreSQL working (native or Docker)
-- [ ] Repo cloned
-- [ ] Editor ready (VS Code, RubyMine, etc.)
+- [x] Ruby installed (version 3.2+)
+- [x] Rails installed (version 7.1+)
+- [x] PostgreSQL working (native or Docker)
+- [x] Repo cloned
+- [x] Editor ready (VS Code, RubyMine, etc.)
 
 ## What's Next
 

@@ -119,11 +119,11 @@ Open `config/routes.rb` and describe what you see.
 
 ## Self-Check
 
-- [ ] App runs at localhost:3000/posts
-- [ ] Can create a new post
-- [ ] Can edit a post
-- [ ] Can delete a post
-- [ ] Opened `config/routes.rb` and understand what `resources :posts` does
+- [x] App runs at localhost:3000/posts
+- [x] Can create a new post
+- [x] Can edit a post
+- [x] Can delete a post
+- [x] Opened `config/routes.rb` and understand what `resources :posts` does
 
 ---
 
