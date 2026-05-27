@@ -31,10 +31,6 @@ class CommentsController < ApplicationController
   def destroy
     @comment.destroy!
 
-    respond_to do |format|
-      format.html { redirect_to comments_path, notice: "Comment was successfully destroyed.", status: :see_other }
-      format.json { head :no_content }
-    end
   end
 
   private
@@ -45,6 +41,6 @@ class CommentsController < ApplicationController
 
     # Only allow a list of trusted parameters through.
     def comment_params
-      params.expect(comment: [ :body, :post_id, :user_id ])
+      params.expect(comment: [:id , :body, :post_id, :user_id ])
     end
 end
