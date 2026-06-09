@@ -69,4 +69,4 @@ end
 
 gem "devise", "~> 5.0"
 
-gem "rails-erd", "~> 1.7", group: :development
+gem "rails-erd", "~> 2.0", group: :development
